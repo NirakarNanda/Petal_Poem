@@ -1,0 +1,23 @@
+{
+  "name": "petal-poem",
+  "version": "1.0.0",
+  "private": true,
+  "description": "\ud83c\udf38 Petal Poem \u2014 a coded garden that never wilts, every flower hides a poem",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "16.4.5",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/three": "0.187.0",
+    "typescript": "^5.9.3"
+  }
+}

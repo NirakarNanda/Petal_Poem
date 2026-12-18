@@ -1,28 +1,48 @@
-# 🌸 Petal Poems
+# 🌸 Petal Poem
 
-**The Poem Garden** — a coded garden that never wilts, where every flower hides a poem.
+*A coded garden that never wilts — every flower hides a poem.*
 
-Tap any flower in the field and it glows, bursts into petals, and opens its own short poem. Roses for tenderness, buttercups for joy, lavender for dreams — 48 warm little poems in all, and discovered flowers stay softly lit so the garden remembers where you've been.
+A realistic 3D flower garden at sunset, built with **Next.js** and
+**Three.js**. Wander among hundreds of blooms under a branching tree,
+with hazy mountains behind, bees working flower to flower, and a low
+glowing sun. **Tap any flower** and it opens the poem it was hiding.
+Slide time forward (or press *Let night fall*) and the garden turns
+moonlit — flowers glow, shooting stars cross, and the fireflies gather
+to write *for you*. Somewhere in the field, one golden flower hides a
+special poem. Can you find it? ✦
 
-## Cool things inside
-
-- 🌅 A sunset that slowly melts into a starry night (or tap **Let night fall**)
-- ✨ Fireflies that gather at night to write *for you* in the sky
-- 🌬️ Wind rippling through the grass that gusts with your pointer
-- 🦋 Butterflies by day, drifting petals, sparkle trails, shooting stars
-- 🌟 One hidden golden flower with a special poem
-- 🔊 Optional generated wind-and-chimes sound (starts off)
-
-## Run it
-
-It's a single self-contained `index.html` — just open it in a browser, or serve the folder:
+## Run it (Windows PowerShell)
 
 ```powershell
-npx serve .
+npm install
+npm run dev
 ```
 
-680 flowers on desktop, 540 on phones. No build step, no dependencies to install.
+Then open http://localhost:3000 and tap a flower. 🌷
 
----
+For a production build:
 
-*She loves flowers… so I coded her a garden that never wilts.* 🌹
+```powershell
+npm run build
+npm start
+```
+
+## Make it yours
+
+- **Poems** live in [`lib/poems.ts`](lib/poems.ts) — 48 poems grouped by
+  flower (Rose, Marigold, Lavender, Bluebell…), plus the golden flower's
+  poem. Add your own lines; the garden will hide them in the blooms.
+- **The garden engine** is [`lib/garden-engine.ts`](lib/garden-engine.ts) —
+  flowers, tree, mountains, sun, moon, bees, fireflies, sound.
+- **The frame** (header, counter, controls, poem card) is
+  [`components/PoemGarden.tsx`](components/PoemGarden.tsx), styled by
+  [`app/globals.css`](app/globals.css).
+- Photographic bark/ground/leaf textures and the scanned wildflowers are
+  CC0 assets from [Poly Haven](https://polyhaven.com), kept as data URIs
+  in [`lib/assets.ts`](lib/assets.ts).
+
+## Little things to try
+
+- 🎧 Toggle the ♪ button for gentle wind-and-chimes garden sounds.
+- 🌙 Drag the time slider slowly and watch the bees go home.
+- 🏆 Find all the poems — and the one golden flower.
